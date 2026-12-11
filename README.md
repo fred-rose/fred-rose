@@ -1,7 +1,9 @@
 # Hi, I'm Fred Rose 👋
 
 🎓 **Analysis and Systems Development student at IESB**  
-💻 **Junior Full-stack Developer focused on React, TypeScript, Python and web applications**  
+💻 **Software development student focused on React, TypeScript, Python and Django**  
+🎯 Looking for an **IT / software development internship**  
+🌐 Portfolio: **[portiflio-gold.vercel.app](https://portiflio-gold.vercel.app/)**  
 🚀 Building practical projects with front-end, back-end, APIs, databases and automated tests  
 🤖 Currently exploring **LLMs, RAG, embeddings and AI-powered applications**
 
@@ -13,7 +15,7 @@ I'm a software development student focused on turning ideas and real problems in
 
 My current stack is centered around **React, TypeScript, JavaScript, Python and Django**, with hands-on experience building dashboards, REST APIs, CRUD applications, business rules, authentication flows and automated tests.
 
-I'm especially interested in **Front-end, Full-stack development and AI-powered products**, and I'm currently looking for an **internship or junior developer opportunity** where I can contribute, learn and grow with a development team.
+I'm especially interested in **Front-end, Full-stack development and AI-powered products**, and I'm currently looking for an **internship opportunity** where I can contribute, learn and grow with a development team.
 
 ---
 
@@ -38,8 +40,6 @@ I'm especially interested in **Front-end, Full-stack development and AI-powered 
 
 ### Databases
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 ### Tools & Quality
@@ -63,6 +63,15 @@ Personal finance dashboard built with **React, TypeScript, Vite and Tailwind CSS
 - Financial alerts and projections
 - IndexedDB persistence
 - Unit and E2E tests with **Vitest and Playwright**
+
+### 🛒 [Vitrine Marketplace](https://github.com/fred-rose/vitrine-marketplace)
+
+Marketplace built with **Python, Django and Django REST Framework**, deployed on Render.
+
+- Catalog, cart, orders and seller dashboard
+- Atomic checkout with stock reservation
+- Stripe Checkout (test mode) with signed webhook
+- REST API for products, orders and reviews
 
 ### 📚 [Django Library System](https://github.com/fred-rose/iesb-biblioteca-django)
 
@@ -103,7 +112,7 @@ Production planning prototype created to track daily goals across multiple store
 - RAG (Retrieval-Augmented Generation)
 - Embeddings and vector databases
 - LangChain and LlamaIndex fundamentals
-- PostgreSQL and scalable application architecture
+- PostgreSQL, MySQL and scalable application architecture
 
 ---
 
@@ -117,6 +126,8 @@ Production planning prototype created to track daily goals across multiple store
 
 ## 📫 Let's connect
 
-I'm currently open to **internship and junior developer opportunities**, especially in **Front-end, Full-stack and AI-related projects**.
+I'm currently open to **internship opportunities**, especially in **Front-end, Full-stack and AI-related projects**.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-portiflio--gold.vercel.app-0EA5E9?style=for-the-badge)](https://portiflio-gold.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fred_Rose-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/fred-rose-a3b5451b2/)
 [![GitHub](https://img.shields.io/badge/GitHub-fred--rose-181717?style=for-the-badge&logo=github)](https://github.com/fred-rose)
