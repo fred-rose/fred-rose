@@ -56,7 +56,7 @@ I'm especially interested in **Front-end, Full-stack development and AI-powered 
 
 ### 📊 [Vértice Finance](https://github.com/fred-rose/vertice-finance)
 
-Personal finance dashboard built with **React, TypeScript, Vite and Tailwind CSS**.
+Personal finance dashboard built with **React, TypeScript, Vite and Tailwind CSS**, with 679 unit tests and 9 E2E tests (Vitest, Playwright).
 
 - Financial transactions, accounts, categories and goals
 - CSV/XLSX import and CSV export
